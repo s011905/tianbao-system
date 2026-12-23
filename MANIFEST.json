@@ -65,7 +65,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "b6384d47df3a5a2d046981e67fd5b4ecb022eaa7ae3ab28e2e517e4accbdfdbd"
+    "sha256": "05081859eb57a62d923b4a23c4640440c5804ce8591df77842bf4388be23a9cd"
   },
   {
     "path": "Restore.ps1",
@@ -102,5 +102,13 @@
   {
     "path": "启动系统.cmd",
     "sha256": "482acf9dffffbd2a4bd47cc9d2323811154165285b9875d5e6a3872a367c1740"
+  },
+  {
+    "path": "Restore-FullMigration.ps1",
+    "sha256": "914bb964031997972e0f10f8ad1f90c2a9bf2db5899319227c7e844f45631b65"
+  },
+  {
+    "path": "Restore-FullMigration.cmd",
+    "sha256": "437e120ea630ecc4faf7cc162d9b6eb0e2962a1b867895cfe1a721a05b9d4fa8"
   }
 ]

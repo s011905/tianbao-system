@@ -68,3 +68,11 @@ ps应显示服务运行；应用初始化过程中可能暂时返回503。Stop�
 执行`scripts/Test-Acceptance.ps1`验证真实登录、两用户隔离、表单、文件、导出与权限。测试在指定新项目中创建明确标记样例；不自动删除数据。验收结果写入private/evidence，禁止上传令牌、正文或账户明文密码。仓库evidence仅允许脱敏摘要。
 
 PRD、源码可公开审查，但本项目当前GitHub仓库为Private；变更可见性由仓库所有者决定。一键部署包不是Docker Desktop安装器，也不包含已部署公网云服务器。
+
+## 保留现有系统：完整迁移模式
+
+需要原账号、密码、填报记录、管理员表头、附件、日志和备份自动出现时，使用单独的完整迁移包，双击其中“恢复完整系统.cmd”；不要用Start.ps1初始化新环境代替迁移。
+
+仓库根目录Restore-FullMigration.ps1提供完整恢复逻辑，需与完整包中的.env、compose.yaml、payload/runtime-volumes.tar.gz、payload-hashes.json、guard-plugin、gateway一起放在同一目录使用。它拒绝覆盖非空卷。该工具不下载或包含任何真实数据快照。
+
+GitHub仅提供代码和恢复工具；现有系统的真实数据及密钥保存在本地敏感完整迁移包中。账号密码以平台哈希恢复并保持原密码有效，不是以明文账号清单分发。详细边界见[完整迁移说明](docs/FULL-MIGRATION.md)。
