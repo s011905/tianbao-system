@@ -17,3 +17,7 @@
 *.key
 *.zip
 .DS_Store
+
+private/
+**/.env
+

@@ -1,23 +1,39 @@
 [
   {
     "path": ".dockerignore",
-    "sha256": "f9ced33bc6b51502ab64ff7062c633c52681cb3579ca085f641f78a321ae7377"
+    "sha256": "c3d54eea3198da76305935a4b9659ddb6ed6bc5654621181fad8e03f23fdbe12"
   },
   {
     "path": ".env.example",
-    "sha256": "a817dca9d34e3a6ee02ddbbfebd8e63f282a416b8c92c4d903f8ac10da7a6d5b"
+    "sha256": "893c84458280b2cc2053ac4288910a5f6ed2c9cd2486e5f688faeb4834a12a02"
   },
   {
     "path": ".gitignore",
-    "sha256": "1d4e8b2541d52c74565e528e292056788bfd8ce1707d61c21fd7a8424fd5a1ed"
+    "sha256": "fbf20d2c505fdcf723e6e2bf911c091eafe17c7f08bc6e244e102c113ff4d417"
   },
   {
-    "path": "compose.plugin.example.yaml",
-    "sha256": "4bf11a92ac46afdc7d92d4753ac5b63dff04fb00081541918587151b936c2f4c"
+    "path": "Backup.ps1",
+    "sha256": "758d843d40043cfff163cffd40a7785ce6376c03cd05dbfc564b640d64734ad1"
+  },
+  {
+    "path": "compose.yaml",
+    "sha256": "53e9a1f5f3ef414f1ef11af183eb4a5bb1d2b2b22e85d03e25f761b06dd1b413"
+  },
+  {
+    "path": "Dockerfile",
+    "sha256": "e62361806a90428c4026b5d3f79d98de7004efb5f544401b65df2fd60acd234d"
+  },
+  {
+    "path": "docs/PRD.md",
+    "sha256": "13f0049d8af5ff5fdeabcd5a1ad5f6697a7701cf03e0021692440d94d9c0a9c8"
+  },
+  {
+    "path": "evidence/acceptance-summary.json",
+    "sha256": "71d2e37ca8d52a29560bcd6cff8f22988e9829f50a28338adcf63b3bfcd5d06f"
   },
   {
     "path": "gateway/nginx.conf.template",
-    "sha256": "8b58c260cfe8f81e16cfe9b286c9ac0d12ac0fe20e6d189e3384b994405558d3"
+    "sha256": "55cd9b943ea0307ff0c11990bbf2f9418a86101130e3658c3a4b2f7ccefc7df4"
   },
   {
     "path": "guard-plugin/dist/client/index.js",
@@ -49,14 +65,42 @@
   },
   {
     "path": "README.md",
-    "sha256": "9fa058fc0d5e52634590eacbc3191a8e9311725f840a91a034e45258457d61b1"
+    "sha256": "b6384d47df3a5a2d046981e67fd5b4ecb022eaa7ae3ab28e2e517e4accbdfdbd"
   },
   {
-    "path": "scripts/setup-admin-features.ps1",
-    "sha256": "1c9a9e5f97a1c5e8bc2aca6c34447d2f2e74d7978a3dcd86d595d15f37b26071"
+    "path": "Restore.ps1",
+    "sha256": "e07832ebfce9180ee2e42689e992dbbd56b83c556a4859a6b83d8e426dd76c22"
   },
   {
-    "path": "scripts/setup-guard-fields.ps1",
-    "sha256": "4519e5d3fa281700fd1a860a6995bd0544ec37f24eb470971b10902f5bfa1ce2"
+    "path": "scripts/acceptance.cjs",
+    "sha256": "20b45308f897f2ee975ae64b9f29e3d3e74269fe2a2d0a673be48267f8bfacc6"
+  },
+  {
+    "path": "scripts/initialize.cjs",
+    "sha256": "25620e8df5008cdd2df567cb71ebe45806ab97f22c7922a887fbbb659cc6721a"
+  },
+  {
+    "path": "scripts/Test-Acceptance.ps1",
+    "sha256": "c8bc28ef36626b6e60e3c3bf620d00728bb22d6055b48b06de7b13736e30be8e"
+  },
+  {
+    "path": "scripts/verify-restore.cjs",
+    "sha256": "d0b804a8577e0a184efe687652a3fe47a9e9bea387e33b8fd366f33e4cde0899"
+  },
+  {
+    "path": "Start.ps1",
+    "sha256": "8578c6e94a70705a1f559b5bd446ed5b548035d6c107388e414981609073fbfc"
+  },
+  {
+    "path": "Stop.ps1",
+    "sha256": "f1024e2f152ec3f7bb6c74deabbb290b34e8a9be9b4c7729ec1f31bcc27c65ea"
+  },
+  {
+    "path": "versions.lock.json",
+    "sha256": "011b6a806380c9203d1468822490fb3c7e167a8e0d744b09986a7aaf48b78595"
+  },
+  {
+    "path": "启动系统.cmd",
+    "sha256": "482acf9dffffbd2a4bd47cc9d2323811154165285b9875d5e6a3872a367c1740"
   }
 ]

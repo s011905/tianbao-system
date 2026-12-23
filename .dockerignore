@@ -10,3 +10,7 @@ node_modules
 *.xlsx
 *.sql
 *.dump
+
+private
+.env.example
+

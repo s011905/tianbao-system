@@ -1,0 +1,9 @@
+{
+  "nocobase": "nocobase/nocobase@sha256:3b4318c05292b7fe652f296892624194a7a935af6f14352d3d61287a7f0c3b78",
+  "postgres": "postgres@sha256:933463a6c8eba2b9f5cd414138738cd8d5519cd2c471214c222652f547a66a32",
+  "redis": "redis@sha256:2e3eb11462c4e3759e6972678dd051d150ff54b1e60714b3c33b701260172a90",
+  "minio": "minio/minio@sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e",
+  "nginx": "nginx@sha256:583b7f2fce1cdb8da5ad5c39ebd3c33b98b87d493190e548bdee1fa8c619c311",
+  "plugin": "0.1.0",
+  "platformVersion": "2.2.40"
+}

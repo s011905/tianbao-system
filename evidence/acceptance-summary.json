@@ -1,0 +1,9 @@
+{
+  "deployment": "fresh isolated Compose project; no original data imported",
+  "freshStart": "passed",
+  "apiChecks": {"passed": 22, "failed": 0},
+  "verified": ["admin login", "account creation", "reporter isolation", "management denial", "private upload", "owner download exact content", "non-owner download denial", "save", "submit", "submitted deletion denial", "return", "xlsx response", "disable account", "old session denial"],
+  "backupRestore": {"database": "passed", "login": "passed", "schema": "passed", "privateFileContent": "passed"},
+  "notVerified": ["fresh Windows computer Docker Desktop installation", "real public proxy/tunnel deployment", "browser end-to-end regression", "load capacity"],
+  "credentialsOrBusinessDataIncluded": false
+}

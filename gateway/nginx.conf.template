@@ -15,7 +15,7 @@ http {
     default $scheme;
     PUBLIC_HOST_REPLACE_BEFORE_DEPLOY https;
   }
-  upstream app { server tianbao-nocobase:13000; }
+  upstream app { server app:13000; }
   server {
     listen 8080;
     absolute_redirect off;
@@ -46,4 +46,5 @@ http {
     location / { return 404; }
   }
 }
+
 
