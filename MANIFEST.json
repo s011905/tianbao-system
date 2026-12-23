@@ -25,11 +25,11 @@
   },
   {
     "path": "guard-plugin/dist/server/admin-features.js",
-    "sha256": "489579d46a0d4b73c7325866e3e8141afeeae1e83995291a001e74222403ddf3"
+    "sha256": "c23d795338855f96b228b90f8cf3383c0814f475bd69a0f2497c289f2c028b92"
   },
   {
     "path": "guard-plugin/dist/server/admin-ui.js",
-    "sha256": "5e6ca85ab47004883e4b14fac96de9170694c8356787955ed4f3a1002b6eca11"
+    "sha256": "18d04eebcb1f13facd52992ca6eeba351216f0852d5589b163bba4fe6f6345d7"
   },
   {
     "path": "guard-plugin/dist/server/index.js",
@@ -37,7 +37,7 @@
   },
   {
     "path": "guard-plugin/dist/server/portal.html",
-    "sha256": "377a26a33243cbfa6161f017562f514d6d9dfc937d6b654a4e3756313c237081"
+    "sha256": "dbef5c872bb17f3ee1ec7a94413dcd58a4613cb19b629fe35351f42dde8bbe57"
   },
   {
     "path": "guard-plugin/package.json",
