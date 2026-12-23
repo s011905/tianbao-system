@@ -1,0 +1,6 @@
+services:
+  nocobase:
+    volumes:
+      - ./guard-plugin:/app/nocobase/node_modules/@local/plugin-tianbao-guard:ro
+# Merge with a freshly configured NocoBase Compose deployment.
+# Runtime database, storage and credentials must be external to this source tree.

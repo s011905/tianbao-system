@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+backups
+data
+storage
+uploads
+logs
+node_modules
+*.xlsx
+*.sql
+*.dump

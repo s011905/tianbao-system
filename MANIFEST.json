@@ -1,0 +1,62 @@
+[
+  {
+    "path": ".dockerignore",
+    "sha256": "f9ced33bc6b51502ab64ff7062c633c52681cb3579ca085f641f78a321ae7377"
+  },
+  {
+    "path": ".env.example",
+    "sha256": "a817dca9d34e3a6ee02ddbbfebd8e63f282a416b8c92c4d903f8ac10da7a6d5b"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "1d4e8b2541d52c74565e528e292056788bfd8ce1707d61c21fd7a8424fd5a1ed"
+  },
+  {
+    "path": "compose.plugin.example.yaml",
+    "sha256": "4bf11a92ac46afdc7d92d4753ac5b63dff04fb00081541918587151b936c2f4c"
+  },
+  {
+    "path": "gateway/nginx.conf.template",
+    "sha256": "8b58c260cfe8f81e16cfe9b286c9ac0d12ac0fe20e6d189e3384b994405558d3"
+  },
+  {
+    "path": "guard-plugin/dist/client/index.js",
+    "sha256": "af9f0772e4234ae01a1f2e2cee266e45b276c851934d25d5cb1f128e9a9c72dc"
+  },
+  {
+    "path": "guard-plugin/dist/server/admin-features.js",
+    "sha256": "489579d46a0d4b73c7325866e3e8141afeeae1e83995291a001e74222403ddf3"
+  },
+  {
+    "path": "guard-plugin/dist/server/admin-ui.js",
+    "sha256": "5e6ca85ab47004883e4b14fac96de9170694c8356787955ed4f3a1002b6eca11"
+  },
+  {
+    "path": "guard-plugin/dist/server/index.js",
+    "sha256": "c7c10a65382e8526ceb6d38e236174ab1c6436aa298d39b03c093bc3e4ce77c7"
+  },
+  {
+    "path": "guard-plugin/dist/server/portal.html",
+    "sha256": "377a26a33243cbfa6161f017562f514d6d9dfc937d6b654a4e3756313c237081"
+  },
+  {
+    "path": "guard-plugin/package.json",
+    "sha256": "0131b41069fd18d1827523e8fca89ba79996b4bcc1e5e77a35a05126e4eff29f"
+  },
+  {
+    "path": "guard-plugin/server.js",
+    "sha256": "8846be44d44245e54e7e455110fdea121f9cbaa176f6080f884201e783815ca6"
+  },
+  {
+    "path": "README.md",
+    "sha256": "9fa058fc0d5e52634590eacbc3191a8e9311725f840a91a034e45258457d61b1"
+  },
+  {
+    "path": "scripts/setup-admin-features.ps1",
+    "sha256": "1c9a9e5f97a1c5e8bc2aca6c34447d2f2e74d7978a3dcd86d595d15f37b26071"
+  },
+  {
+    "path": "scripts/setup-guard-fields.ps1",
+    "sha256": "4519e5d3fa281700fd1a860a6995bd0544ec37f24eb470971b10902f5bfa1ce2"
+  }
+]

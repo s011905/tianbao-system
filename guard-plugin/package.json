@@ -1,0 +1,1 @@
+{"name":"@local/plugin-tianbao-guard","version":"0.1.0","main":"dist/server/index.js","description":"Local POC: private file streams and guarded report lifecycle","license":"UNLICENSED","nocobase":{"supportedVersions":["2.x"]}}
