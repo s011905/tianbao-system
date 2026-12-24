@@ -9,6 +9,7 @@ class TianbaoGuard extends Plugin {
     this.dir = path.resolve('storage/tianbao-guard');
     await fs.mkdir(this.dir,{recursive:true});
     let extensions;
+    const platformGates=new Map();require('./native-entry')(this,platformGates);
     const audit = async (ctx, action, target, result) => {
       ctx.state.tianbaoRequestId ||= crypto.randomUUID();
       await fs.appendFile(path.join(this.dir,'audit.jsonl'),JSON.stringify({time:new Date().toISOString(),userId:ctx.state.currentUser?.id||null,action,target:String(target||''),result,requestId:ctx.state.tianbaoRequestId})+'\n');
@@ -64,6 +65,13 @@ class TianbaoGuard extends Plugin {
     extensions=require('./admin-features')(this,{audit,identity,run,validateFile});
     this.app.resourcer.define({name:'tianbao',actions:{
       ...extensions.actions,
+      openPlatformAdmin:run(async(ctx,u)=>{
+        if(!u.accountAdmin)ctx.throw(403,'仅系统管理员可进入平台后台');
+        for(const [key,value] of platformGates)if(value.expires<Date.now())platformGates.delete(key);
+        const nonce=crypto.randomBytes(32).toString('hex');platformGates.set(nonce,{id:u.id,expires:Date.now()+30*60*1000});
+        ctx.cookies.set('tb-platform-admin',nonce,{httpOnly:true,sameSite:'strict',path:'/admin',signed:false,overwrite:true,secure:ctx.secure,maxAge:30*60*1000});
+        ctx.set('Cache-Control','no-store');ctx.body={url:'http://127.0.0.1:'+(process.env.TIANBAO_ADMIN_PORT||13000)+'/admin'};
+      }),
       deleteRecord:run(async(ctx,u)=>{if(u.manager&&!u.accountAdmin)ctx.throw(403);if(!u.accountAdmin)await notClosed(ctx);const id=await locked(ctx,async(row,t)=>{if(!['draft','returned'].includes(row.status||'draft'))ctx.throw(409,'已提交记录须先退回');if(!u.accountAdmin&&!canEdit(row,u))ctx.throw(403,'只能删除本人草稿或退回记录');if(Number(ctx.action.params.values?.version)!==Number(row.version||0))ctx.throw(409,'记录已变化，请刷新');const id=row.id;await row.destroy({transaction:t,context:ctx});return id;});ctx.body={ok:true,id};await audit(ctx,'deleteRecord',id,200);}),
       session:run(async(ctx,u)=>{ctx.body={id:u.id,manager:u.manager,role:u.role,accountAdmin:u.accountAdmin,...await settings()};}),
       save:run(async(ctx,u)=>{
@@ -96,11 +104,14 @@ class TianbaoGuard extends Plugin {
       }),
       audit:run(async(ctx,u)=>{if(!u.manager)ctx.throw(403);let s='';try{s=await fs.readFile(path.join(this.dir,'audit.jsonl'),'utf8')}catch(e){if(e.code!=='ENOENT')throw e}ctx.body=s.trim().split('\n').filter(Boolean).slice(-200).map(v=>JSON.parse(v));})
     }});
-    this.app.acl.allow('tianbao',['session','save','deleteRecord','submit','returnForCorrection','deadline','audit',...Object.keys(extensions.actions)],'loggedIn');
+    this.app.acl.allow('tianbao',['openPlatformAdmin','session','save','deleteRecord','submit','returnForCorrection','deadline','audit',...Object.keys(extensions.actions)],'loggedIn');
     // Intercept direct CRUD as well as the enhanced page: UI visibility is not a security boundary.
     this.app.resourcer.use(async(ctx,next)=>{
       const {resourceName:r,actionName:a}=ctx.action;
       if(ctx.state.currentUser)await extensions.userState(ctx);
+      if(/^(desktopRoutes|uiSchemas|uiSchemaTemplates|uiSchemaTreePath)(\.|$)/.test(r)){
+        const u=await identity(ctx);if(!u.accountAdmin){await audit(ctx,'legacyPageDenied',r,403);ctx.throw(403,'旧页面已停用，请从 /api/tianbao-portal 填报');}
+      }
       if(/^(monthly_report|report_files|attachments)\./.test(r)&&!['list','get'].includes(a)){
         await audit(ctx,r+':'+a,'',403);ctx.throw(403,'禁止通过关联接口绕过受控操作');
       }
@@ -142,6 +153,14 @@ class TianbaoGuard extends Plugin {
       }catch(e){await audit(ctx,r+':'+a,ctx.action.params.filterByTk,e.status||500);throw e;}
     },{tag:'tianbaoGuard',after:'auth',before:'createMiddleware'});
     this.app.use(async(ctx,next)=>{
+      if(/^\/admin(?:\/|$)/.test(ctx.path)){
+        const gate=platformGates.get(ctx.cookies.get('tb-platform-admin',{signed:false}));let allowed=false;
+        if(gate&&gate.expires>Date.now()){
+          const account=await this.app.db.getModel('users').findByPk(gate.id);
+          allowed=account&&!account.tbDisabled&&(await account.getRoles()).some(role=>['root','admin'].includes(role.name));
+        }
+        if(!allowed){ctx.set('Cache-Control','no-store');ctx.redirect('/api/tianbao-portal');return;}
+      }
       if(['/tianbao','/tianbao/','/api/tianbao-portal','/api/tianbao-admin.js'].includes(ctx.path)){
         ctx.withoutDataWrapping=true;
         ctx.set('Cache-Control','no-store');ctx.set('X-Content-Type-Options','nosniff');

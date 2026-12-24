@@ -76,3 +76,6 @@ PRD、源码可公开审查，但本项目当前GitHub仓库为Private；变更�
 仓库根目录Restore-FullMigration.ps1提供完整恢复逻辑，需与完整包中的.env、compose.yaml、payload/runtime-volumes.tar.gz、payload-hashes.json、guard-plugin、gateway一起放在同一目录使用。它拒绝覆盖非空卷。该工具不下载或包含任何真实数据快照。
 
 GitHub仅提供代码和恢复工具；现有系统的真实数据及密钥保存在本地敏感完整迁移包中。账号密码以平台哈希恢复并保持原密码有效，不是以明文账号清单分发。详细边界见[完整迁移说明](docs/FULL-MIGRATION.md)。
+## 统一填报入口与管理员后台
+普通填报人和汇总员访问/admin及旧页面地址时跳转到/api/tianbao-portal，旧菜单/页面结构接口在服务端拒绝，不以隐藏菜单代替权限控制。admin/root从本机新版页面的管理设置→平台管理后台进入原生后台；该按钮仅本机显示，授权30分钟，应用重启后需重新开启。公网网关仍不开放/admin。若原生后台要求登录，请使用管理员身份，普通账号无法读取旧页面配置。此修复未删除旧页面设计和业务数据。
+

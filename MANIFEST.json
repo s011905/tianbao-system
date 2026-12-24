@@ -17,7 +17,7 @@
   },
   {
     "path": "compose.yaml",
-    "sha256": "53e9a1f5f3ef414f1ef11af183eb4a5bb1d2b2b22e85d03e25f761b06dd1b413"
+    "sha256": "b0d6f30c9125ef4d3fff9edea892ed5e913c1706c514021888ab99ec6e7a3595"
   },
   {
     "path": "Dockerfile",
@@ -25,15 +25,19 @@
   },
   {
     "path": "docs/PRD.md",
-    "sha256": "13f0049d8af5ff5fdeabcd5a1ad5f6697a7701cf03e0021692440d94d9c0a9c8"
+    "sha256": "1a170e79c15fc66e3b8d70826356e5e9f1c8c938c35fcf4376b33110b1a07933"
   },
   {
     "path": "evidence/acceptance-summary.json",
     "sha256": "71d2e37ca8d52a29560bcd6cff8f22988e9829f50a28338adcf63b3bfcd5d06f"
   },
   {
+    "path": "evidence/legacy-entry-summary.json",
+    "sha256": "7d36841965c29c7375c4b12f0f0af17c7f5af5beba6f146ab56061eef38fa3e7"
+  },
+  {
     "path": "gateway/nginx.conf.template",
-    "sha256": "55cd9b943ea0307ff0c11990bbf2f9418a86101130e3658c3a4b2f7ccefc7df4"
+    "sha256": "0d6abb6e3d177034290594877cda4effdd6319d7b51f9e35e075f0264f7ff586"
   },
   {
     "path": "guard-plugin/dist/client/index.js",
@@ -45,15 +49,19 @@
   },
   {
     "path": "guard-plugin/dist/server/admin-ui.js",
-    "sha256": "18d04eebcb1f13facd52992ca6eeba351216f0852d5589b163bba4fe6f6345d7"
+    "sha256": "76968aad94e7d87c2f3c55578babca8e3e06eb783e5218394ca8f0333f7bfec3"
   },
   {
     "path": "guard-plugin/dist/server/index.js",
-    "sha256": "c7c10a65382e8526ceb6d38e236174ab1c6436aa298d39b03c093bc3e4ce77c7"
+    "sha256": "064d4e4dbb28e62a30e1678d6a82e93bcda1d2d632af1e4743cbff9b1425670c"
+  },
+  {
+    "path": "guard-plugin/dist/server/native-entry.js",
+    "sha256": "c930b180bb6b57c84680be5a303aae52d8bdcc8c585bfbd10d324f28377de361"
   },
   {
     "path": "guard-plugin/dist/server/portal.html",
-    "sha256": "dbef5c872bb17f3ee1ec7a94413dcd58a4613cb19b629fe35351f42dde8bbe57"
+    "sha256": "73af72cbba3d0a4aa874d50b28c09d42067174d4e20b65b83430d174d643928e"
   },
   {
     "path": "guard-plugin/package.json",
@@ -65,7 +73,15 @@
   },
   {
     "path": "README.md",
-    "sha256": "05081859eb57a62d923b4a23c4640440c5804ce8591df77842bf4388be23a9cd"
+    "sha256": "1a23be888147558e3f8dd60d62e2dd40d3840ce9a951e6ea0ceb95473e6b34f8"
+  },
+  {
+    "path": "Restore-FullMigration.cmd",
+    "sha256": "437e120ea630ecc4faf7cc162d9b6eb0e2962a1b867895cfe1a721a05b9d4fa8"
+  },
+  {
+    "path": "Restore-FullMigration.ps1",
+    "sha256": "914bb964031997972e0f10f8ad1f90c2a9bf2db5899319227c7e844f45631b65"
   },
   {
     "path": "Restore.ps1",
@@ -82,6 +98,10 @@
   {
     "path": "scripts/Test-Acceptance.ps1",
     "sha256": "c8bc28ef36626b6e60e3c3bf620d00728bb22d6055b48b06de7b13736e30be8e"
+  },
+  {
+    "path": "scripts/test-legacy-entry.cjs",
+    "sha256": "5c6c106375fb92c3924c9764c4fefe46e89e0bde4f5ac09c7921bac1e516c358"
   },
   {
     "path": "scripts/verify-restore.cjs",
@@ -102,13 +122,5 @@
   {
     "path": "启动系统.cmd",
     "sha256": "482acf9dffffbd2a4bd47cc9d2323811154165285b9875d5e6a3872a367c1740"
-  },
-  {
-    "path": "Restore-FullMigration.ps1",
-    "sha256": "914bb964031997972e0f10f8ad1f90c2a9bf2db5899319227c7e844f45631b65"
-  },
-  {
-    "path": "Restore-FullMigration.cmd",
-    "sha256": "437e120ea630ecc4faf7cc162d9b6eb0e2962a1b867895cfe1a721a05b9d4fa8"
   }
 ]

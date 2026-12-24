@@ -1,0 +1,9 @@
+{
+  "legacyEntryChecks": {"passed": 18, "failed": 0},
+  "coreBusinessRegression": {"passed": 22, "failed": 0},
+  "verified": ["admin URL redirects to new portal", "nested legacy URL redirects", "fake gate cookie rejected", "reporter route API denied", "manager schema API denied", "reporter and manager cannot open platform gate", "admin native routes retained", "new portal and business list preserved", "explicit admin gate permits native HTML", "public gateway blocks native admin"],
+  "administratorEntry": "Local new portal -> management settings -> platform management button; 30 minute gate, renewed after application restart",
+  "notVerified": ["browser UI end-to-end", "real public proxy deployment"],
+  "existingBusinessDataDeleted": false,
+  "credentialsIncluded": false
+}

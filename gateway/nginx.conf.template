@@ -36,7 +36,7 @@ http {
       limit_req zone=login burst=5 nodelay;
       proxy_pass http://app;
     }
-    location ~ ^/api/tianbao:(session|save|deleteRecord|submit|returnForCorrection|deadline|audit|formSchema|publishForm|usersList|userCreate|userUpdate|userPassword|exportTable)$ {
+    location ~ ^/api/tianbao:(session|openPlatformAdmin|save|deleteRecord|submit|returnForCorrection|deadline|audit|formSchema|publishForm|usersList|userCreate|userUpdate|userPassword|exportTable)$ {
       limit_req zone=api burst=30 nodelay;
       proxy_pass http://app;
     }
