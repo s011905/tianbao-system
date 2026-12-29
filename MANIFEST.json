@@ -1,126 +1,250 @@
-[
-  {
-    "path": ".dockerignore",
-    "sha256": "c3d54eea3198da76305935a4b9659ddb6ed6bc5654621181fad8e03f23fdbe12"
-  },
-  {
-    "path": ".env.example",
-    "sha256": "893c84458280b2cc2053ac4288910a5f6ed2c9cd2486e5f688faeb4834a12a02"
-  },
-  {
-    "path": ".gitignore",
-    "sha256": "fbf20d2c505fdcf723e6e2bf911c091eafe17c7f08bc6e244e102c113ff4d417"
-  },
-  {
-    "path": "Backup.ps1",
-    "sha256": "758d843d40043cfff163cffd40a7785ce6376c03cd05dbfc564b640d64734ad1"
-  },
-  {
-    "path": "compose.yaml",
-    "sha256": "b0d6f30c9125ef4d3fff9edea892ed5e913c1706c514021888ab99ec6e7a3595"
-  },
-  {
-    "path": "Dockerfile",
-    "sha256": "e62361806a90428c4026b5d3f79d98de7004efb5f544401b65df2fd60acd234d"
-  },
-  {
-    "path": "docs/PRD.md",
-    "sha256": "1a170e79c15fc66e3b8d70826356e5e9f1c8c938c35fcf4376b33110b1a07933"
-  },
-  {
-    "path": "evidence/acceptance-summary.json",
-    "sha256": "71d2e37ca8d52a29560bcd6cff8f22988e9829f50a28338adcf63b3bfcd5d06f"
-  },
-  {
-    "path": "evidence/legacy-entry-summary.json",
-    "sha256": "7d36841965c29c7375c4b12f0f0af17c7f5af5beba6f146ab56061eef38fa3e7"
-  },
-  {
-    "path": "gateway/nginx.conf.template",
-    "sha256": "0d6abb6e3d177034290594877cda4effdd6319d7b51f9e35e075f0264f7ff586"
-  },
-  {
-    "path": "guard-plugin/dist/client/index.js",
-    "sha256": "af9f0772e4234ae01a1f2e2cee266e45b276c851934d25d5cb1f128e9a9c72dc"
-  },
-  {
-    "path": "guard-plugin/dist/server/admin-features.js",
-    "sha256": "c23d795338855f96b228b90f8cf3383c0814f475bd69a0f2497c289f2c028b92"
-  },
-  {
-    "path": "guard-plugin/dist/server/admin-ui.js",
-    "sha256": "76968aad94e7d87c2f3c55578babca8e3e06eb783e5218394ca8f0333f7bfec3"
-  },
-  {
-    "path": "guard-plugin/dist/server/index.js",
-    "sha256": "064d4e4dbb28e62a30e1678d6a82e93bcda1d2d632af1e4743cbff9b1425670c"
-  },
-  {
-    "path": "guard-plugin/dist/server/native-entry.js",
-    "sha256": "c930b180bb6b57c84680be5a303aae52d8bdcc8c585bfbd10d324f28377de361"
-  },
-  {
-    "path": "guard-plugin/dist/server/portal.html",
-    "sha256": "73af72cbba3d0a4aa874d50b28c09d42067174d4e20b65b83430d174d643928e"
-  },
-  {
-    "path": "guard-plugin/package.json",
-    "sha256": "0131b41069fd18d1827523e8fca89ba79996b4bcc1e5e77a35a05126e4eff29f"
-  },
-  {
-    "path": "guard-plugin/server.js",
-    "sha256": "8846be44d44245e54e7e455110fdea121f9cbaa176f6080f884201e783815ca6"
-  },
-  {
-    "path": "README.md",
-    "sha256": "1a23be888147558e3f8dd60d62e2dd40d3840ce9a951e6ea0ceb95473e6b34f8"
-  },
-  {
-    "path": "Restore-FullMigration.cmd",
-    "sha256": "437e120ea630ecc4faf7cc162d9b6eb0e2962a1b867895cfe1a721a05b9d4fa8"
-  },
-  {
-    "path": "Restore-FullMigration.ps1",
-    "sha256": "914bb964031997972e0f10f8ad1f90c2a9bf2db5899319227c7e844f45631b65"
-  },
-  {
-    "path": "Restore.ps1",
-    "sha256": "e07832ebfce9180ee2e42689e992dbbd56b83c556a4859a6b83d8e426dd76c22"
-  },
-  {
-    "path": "scripts/acceptance.cjs",
-    "sha256": "20b45308f897f2ee975ae64b9f29e3d3e74269fe2a2d0a673be48267f8bfacc6"
-  },
-  {
-    "path": "scripts/initialize.cjs",
-    "sha256": "25620e8df5008cdd2df567cb71ebe45806ab97f22c7922a887fbbb659cc6721a"
-  },
-  {
-    "path": "scripts/Test-Acceptance.ps1",
-    "sha256": "c8bc28ef36626b6e60e3c3bf620d00728bb22d6055b48b06de7b13736e30be8e"
-  },
-  {
-    "path": "scripts/test-legacy-entry.cjs",
-    "sha256": "5c6c106375fb92c3924c9764c4fefe46e89e0bde4f5ac09c7921bac1e516c358"
-  },
-  {
-    "path": "scripts/verify-restore.cjs",
-    "sha256": "d0b804a8577e0a184efe687652a3fe47a9e9bea387e33b8fd366f33e4cde0899"
-  },
-  {
-    "path": "Start.ps1",
-    "sha256": "8578c6e94a70705a1f559b5bd446ed5b548035d6c107388e414981609073fbfc"
-  },
-  {
-    "path": "Stop.ps1",
-    "sha256": "f1024e2f152ec3f7bb6c74deabbb290b34e8a9be9b4c7729ec1f31bcc27c65ea"
-  },
-  {
-    "path": "versions.lock.json",
-    "sha256": "011b6a806380c9203d1468822490fb3c7e167a8e0d744b09986a7aaf48b78595"
-  },
-  {
-    "path": "启动系统.cmd",
-    "sha256": "482acf9dffffbd2a4bd47cc9d2323811154165285b9875d5e6a3872a367c1740"
-  }
-]
+{
+  "version": "2.0.0",
+  "containsUserData": false,
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "fd83ab4a06703999eb6f263712a95b2d82e06e3fcdaef440294402085f102027"
+    },
+    {
+      "path": ".env.example",
+      "sha256": "4a63baec2af9be94452681586e3ac489fb0acee6757e177ec0cf045c7a53fee3"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5d3ee96a548032c9906d27eed2e06c22117ec815169ba08c5bad1a181bd10fab"
+    },
+    {
+      "path": "Backup.ps1",
+      "sha256": "bd64d4a9b1b7d94c9922f320adccbdd647033d0f68f1469d0dc63bb02b13eea3"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "ab4876d8194e57715ab14e5387b7094610b67c4fe1e297a6cc1dc5a53a91b2b5"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "b9cf0e1c7f8e5de976725c37b151ecb833ab845001fa54109465255e4b8d7468"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ed00ec4b77d5103c6c2ba739ac893620f4cccc60425c25a029c6c06aec456768"
+    },
+    {
+      "path": "Start.ps1",
+      "sha256": "48f6fc06f5f686082dc2b41bb24b436ec8f4834057e21afe65f0671197ad31fe"
+    },
+    {
+      "path": "Stop.ps1",
+      "sha256": "30b0efbc382a38ff9b10cf8c150f50686a2ad065791d39a8a4d6814372e0ebd0"
+    },
+    {
+      "path": "VERSION",
+      "sha256": "c28fcca53637bc88e124af1725df13cb98c69dedefd62fb3cdbe1cdb6b760624"
+    },
+    {
+      "path": "admin.go",
+      "sha256": "284af55723cdb42a7ea83b76bce706824980816d3673e01e49bce60d8a74449a"
+    },
+    {
+      "path": "bootstrap-fields.json",
+      "sha256": "e7bf99a388536295dfc63871a4a0125db8386a8062888bb35cc9a4794b78ebc9"
+    },
+    {
+      "path": "bootstrap.go",
+      "sha256": "9744ffd533de3cf7042c1b43d6c1adf1e822fbce749456df4343389ed56d023e"
+    },
+    {
+      "path": "bootstrap_test.go",
+      "sha256": "57e772b1166380f90f66c5846507b0308e5794372ca978d9f59347a61498002a"
+    },
+    {
+      "path": "compat_test.go",
+      "sha256": "4ea76b4d85d2cb54da2d3571541547436e154e3c4d5cea47c1cc809006fb79fe"
+    },
+    {
+      "path": "compose.yaml",
+      "sha256": "2bd497b1c019de904b40e556c7004d7648bb4f5fef55aa094d19d280f7c2673b"
+    },
+    {
+      "path": "docs/DEPLOYMENT-ACCEPTANCE.md",
+      "sha256": "0277006dc45f255229d30e3d078f3b4596d5ec7b51d5950ee7e3e542c5aa847c"
+    },
+    {
+      "path": "docs/PRD_原因与导出格式.md",
+      "sha256": "b36d61bbd436a4bc110205aa7ec277c00f584ffc6ef77709e50811f4d5bb8ab6"
+    },
+    {
+      "path": "docs/PRD_开标结果补录.md",
+      "sha256": "7cbf62974a972a1f19ba42df3ce328ef4e39c28b850d30117c5fd62d708c09de"
+    },
+    {
+      "path": "docs/PRD_组织选项.md",
+      "sha256": "7a6113200a967ed34d5caf81d498c0f997c335e07d267a124b4aea77077d127f"
+    },
+    {
+      "path": "export_format_test.go",
+      "sha256": "521e783f2d65e07220b7cded8ee49e2c1696ad6cf9aa391ebb2a58f1abd2acc8"
+    },
+    {
+      "path": "fields.json",
+      "sha256": "babef7ade54b9bfa9ee5580c905566bfaf51fc785e63c50317b3057a5e5c3905"
+    },
+    {
+      "path": "files.go",
+      "sha256": "20a13bd68df6a68e4305a790a55739e8070b1e98de4d850a69588706ea864b7c"
+    },
+    {
+      "path": "go.mod",
+      "sha256": "d4bc116f2b9d0e7cbcda062faf7fefc57c70813b364aa5a06a0a0e125d88a8a7"
+    },
+    {
+      "path": "go.sum",
+      "sha256": "44f45a613f18e6be405de79a8b46aa3dede211b32a6bb7d236fdc74a6d4a501c"
+    },
+    {
+      "path": "licenses/vant-area-data-MIT.txt",
+      "sha256": "d18ad730cd8c4f33a032d9859dd29e5e07b244a41f76af58adb04be7219be383"
+    },
+    {
+      "path": "loss_reasons.go",
+      "sha256": "038764e05836f4e58d8dbee3ae1bee666320fabfcd0a48825afaf72a07c0aa5e"
+    },
+    {
+      "path": "loss_reasons.json",
+      "sha256": "ebf7b8a32b142b38654e7d879251c00a4e35691408e9bdfe3921326df6e9f0a0"
+    },
+    {
+      "path": "main.go",
+      "sha256": "52d1017fba7d28eb89eff1de3164f35636d0a491523ac492000d5527beb83195"
+    },
+    {
+      "path": "main_test.go",
+      "sha256": "2e789cf7363ef1dc75996457e20283f55b202216b22d253bab9004ce584d2fcb"
+    },
+    {
+      "path": "organizations.go",
+      "sha256": "ee82938b8a4f434e4c0cfc43513e1c4af0ee65ff9f514ef680e156599d595443"
+    },
+    {
+      "path": "organizations.json",
+      "sha256": "d9062ed54a328aa6f4139bc55f973e7b1bd210949cbf256c0da8e21ea1818d57"
+    },
+    {
+      "path": "organizations_test.go",
+      "sha256": "8c6a7c46fd55eee2d4d813ca90d55b5fab5e220279fa1cbf6531c4c8003cfeff"
+    },
+    {
+      "path": "outcomes.go",
+      "sha256": "244157ac82cc02f1184f31c966e866801cbf07a990898d52c35d2a476666179a"
+    },
+    {
+      "path": "outcomes_test.go",
+      "sha256": "871a3a6f5cadb1fabbb46526ad9652c102db904f28dcc52d416c2dbb98f1b5bf"
+    },
+    {
+      "path": "regions.json",
+      "sha256": "98712c9f13321155c4a2ec2ee0e66441eb992dd7ae945c56e0a51efd0ece118a"
+    },
+    {
+      "path": "reports.go",
+      "sha256": "da576f00057997483c4d301156139dd80b4fbb1a491045bcd7f8be965f55b4d1"
+    },
+    {
+      "path": "schema.sql",
+      "sha256": "8e769a76bedf78589f3b9f9a056c2f65b458e5ee7af62adc4696e8e9cda6f3b2"
+    },
+    {
+      "path": "scripts/collect-licenses.go",
+      "sha256": "8a3face95bbd18ce4ff3accfedf336517ddf0389eae403ad62ae6b1d7c3df64d"
+    },
+    {
+      "path": "web/index.html",
+      "sha256": "ffe0d7e227013306db1ea5f30cdae9a801b3617ffd95f2484a793f28c2d4b033"
+    },
+    {
+      "path": "web/package-lock.json",
+      "sha256": "65af0200b9fcef1af5678fef700aec48b6e1574119c1c9c865d4310eca833e1f"
+    },
+    {
+      "path": "web/package.json",
+      "sha256": "f56f3990d9943f3004090957cebcb6b0232d9d813f8fca16cbed44307a2809a7"
+    },
+    {
+      "path": "web/src/Accounts.vue",
+      "sha256": "a955a7453c04cc81052320f39407dc1452aa878f0f4c5683208a7bba48b7f087"
+    },
+    {
+      "path": "web/src/App.vue",
+      "sha256": "d5a3a75efc13ceef6e025e6ba175b3a7267f1036465ce96d71034e4c76a6cd6b"
+    },
+    {
+      "path": "web/src/Design.vue",
+      "sha256": "27e47d13b4f4dbf778d8fc311e76007560f2afd1cfc2789747d88a1567141dec"
+    },
+    {
+      "path": "web/src/ExtraFields.vue",
+      "sha256": "224c5e5e2cc73c630507dea10d5224f9b080db72e1a1643c98d35f5cec5d9d1a"
+    },
+    {
+      "path": "web/src/LocationPicker.vue",
+      "sha256": "c09b5f77a25dcaf3b0ed57a0e13986c69f388617ade06c61d0ef86af5bfa53e0"
+    },
+    {
+      "path": "web/src/Modal.vue",
+      "sha256": "b27cb70e188c707034b1f8cfddb24c01be85810035b089723f7dde029bca4b44"
+    },
+    {
+      "path": "web/src/Reports.vue",
+      "sha256": "6f3b168d73a342aa8dcefa6a3922fcc6dc6df3996f264517bbabebd3e8e30c4c"
+    },
+    {
+      "path": "web/src/Settings.vue",
+      "sha256": "0c641c24249bc1699de9f0a5ffbf482585475d72b3a8eb039bac8163129ae13d"
+    },
+    {
+      "path": "web/src/api.ts",
+      "sha256": "835d5d63e4747554706fc9f21dcd47a43e7faed955bae1931ab972525a4e2b4b"
+    },
+    {
+      "path": "web/src/loss-reasons.json",
+      "sha256": "ebf7b8a32b142b38654e7d879251c00a4e35691408e9bdfe3921326df6e9f0a0"
+    },
+    {
+      "path": "web/src/main.ts",
+      "sha256": "376d6b79d3eb52d0193d316f5b32e23251fc6d54ff0fa84094a3552e28e1286b"
+    },
+    {
+      "path": "web/src/regions.json",
+      "sha256": "98712c9f13321155c4a2ec2ee0e66441eb992dd7ae945c56e0a51efd0ece118a"
+    },
+    {
+      "path": "web/src/style.css",
+      "sha256": "ca0b95b5b6edf2f114962888abd4ee396b8799e5c90593de1d4098d2be6dcc96"
+    },
+    {
+      "path": "web/tsconfig.json",
+      "sha256": "be4f59620fc94f6cbbcae8f33b7b18bde17bbdd89815e6b30d41703ee7f47686"
+    },
+    {
+      "path": "web/vite.config.ts",
+      "sha256": "c5c0ef5cbec280ce8a0eaa62972f7bb955900b57c38fd96e562e1bdd26a29a53"
+    },
+    {
+      "path": "workflow.go",
+      "sha256": "0a86f61f32b2ea0436b013745dd643ec17ac8684b89f580b9f1fa7587081efdb"
+    },
+    {
+      "path": "workflow_test.go",
+      "sha256": "c9cc72d08f6bb65765e9a36bd2fc8a2c19697e46351241baf589471da68e65a4"
+    },
+    {
+      "path": "启动系统.cmd",
+      "sha256": "1f3fd0a0c937fd53aa5f092e8f838a5a251a9be2edb00a0b2f3059f571812305"
+    }
+  ]
+}
